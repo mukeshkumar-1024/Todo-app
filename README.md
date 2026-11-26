@@ -2,7 +2,9 @@
 
 A lightweight todo list built with vanilla JavaScript — no framework, no build step.
 
-**Live demo:** _(enable GitHub Pages on this repo and put the link here)_
+**Live demo:** https://todo-app-ryow.onrender.com
+
+> Hosted on Render's free tier, which sleeps when idle — the first load can take up to a minute. After that it is quick.
 
 ---
 
@@ -24,11 +26,6 @@ cd Todo-app
 open index.html        # or just double-click the file
 ```
 
-## Publish it
-
-1. Repo → **Settings** → **Pages**
-2. **Source**: Deploy from a branch · Branch **main** · folder **/ (root)** · **Save**
-3. Live at `https://mukeshkumar-1024.github.io/Todo-app/`
 
 ## Things I would still like to add
 
