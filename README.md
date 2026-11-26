@@ -10,8 +10,7 @@ A lightweight todo list built with vanilla JavaScript — no framework, no build
 
 ## Screenshot
 
-<!-- Take a screenshot, save it as docs/screenshot.png, then uncomment: -->
-<!-- ![Todo app](docs/screenshot.png) -->
+![Todo app](docs/screenshot.png)
 
 ## What it does
 
